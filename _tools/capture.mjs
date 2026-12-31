@@ -26,7 +26,7 @@ async function check(page, name) {
   await p.waitForLoadState('load');
   await p.screenshot({ path: join(ROOT, 'assets/img/og.png') });
   const q = await browser.newPage({ viewport: { width: 180, height: 180 } });
-  await q.setContent(`<body style="margin:0;background:#15171b"><img src="${url('assets/logo/logo-mark.svg')}" style="width:180px;height:180px;display:block;transform:scale(1.0)"></body>`);
+  await q.setContent(`<body style="margin:0;background:#15171b"><img src="${url('favicon.svg')}" style="width:180px;height:180px;display:block"></body>`);
   await q.waitForTimeout(200);
   await q.screenshot({ path: join(ROOT, 'apple-touch-icon.png') });
 }

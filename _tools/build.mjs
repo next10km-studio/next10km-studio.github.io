@@ -25,7 +25,7 @@ const T = {
     lede: 'Small games you can play right away',
     play: 'Play Fuse Slide', road: 'See the road',
     heroAlt: 'Fuse Slide: a purple board with colourful jellies and a fusing combo',
-    laneL: 'KM 0', laneR: 'NEXT 10 KM',
+    laneL: 'KM 0', laneR: 'NEXT 10KM',
     gamesH: 'Games', gamesKm: 'KM 01',
     fs: {
       tag: 'Out now', name: 'Fuse Slide', kind: 'Puzzle / Browser / Mobile + desktop',
@@ -71,7 +71,7 @@ const T = {
     lede: '바로 플레이하는 작은 게임 스튜디오',
     play: 'Fuse Slide 플레이', road: '다음 길 보기',
     heroAlt: 'Fuse Slide: 보라색 보드 위에서 젤리들이 합쳐지는 장면',
-    laneL: 'KM 0', laneR: 'NEXT 10 KM',
+    laneL: 'KM 0', laneR: 'NEXT 10KM',
     gamesH: '게임', gamesKm: 'KM 01',
     fs: {
       tag: '출시', name: 'Fuse Slide', kind: '퍼즐 / 브라우저 / 모바일 + PC',
@@ -154,7 +154,7 @@ function header(c, depth, sub) {
 <a class="skip" href="#main">${c.skip}</a>
 <div class="bar" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
-<a class="brand" href="${idx || './'}" aria-label="NEXT10KM"><img src="${b}assets/logo/logo-mark.svg" alt="" width="32" height="32">NEXT10KM</a>
+<a class="brand" href="${idx || './'}" aria-label="NEXT10KM"><img src="${b}assets/logo/n10-logo-nav.svg" alt="NEXT10KM" width="127" height="33"></a>
 <nav class="nav" aria-label="Main">
 <a href="${a('games')}">${c.nav.games}</a><a href="${a('about')}">${c.nav.about}</a><a href="${a('contact')}">${c.nav.contact}</a>
 </nav>
@@ -191,7 +191,7 @@ ${rail()}
 <div class="wrap">
 <div>
 <p class="eyebrow">${c.eyebrow}</p>
-<h1 class="mark" aria-label="NEXT10KM"><span aria-hidden="true">Next</span><span class="ten" aria-hidden="true">10<small>km</small></span></h1>
+<h1 class="herologo"><img src="${b}assets/logo/n10-logo-nav.svg" alt="NEXT10KM" width="667" height="176"></h1>
 <p class="lede">${c.lede}</p>
 <div class="cta"><a class="btn" href="${PLAY}" target="_blank" rel="noopener">${c.play} ${arrow}</a><a class="btn ghost" href="#games">${c.road}</a></div>
 </div>
