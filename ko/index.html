@@ -1,13 +1,12 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NEXT10KM | 브라우저에서 바로 즐기는 작은 게임</title>
 <meta name="description" content="NEXT10KM은 웹과 모바일 브라우저 게임을 만드는 소규모 인디 스튜디오입니다. 퓨즈 슬라이드를 지금 플레이하세요. 리프트 가디언과 CINDERWHEEL이 뒤를 잇습니다.">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111316" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#111316">
 <link rel="canonical" href="https://next10km-studio.github.io/ko/">
 <link rel="alternate" hreflang="en" href="https://next10km-studio.github.io/en/">
 <link rel="alternate" hreflang="ko" href="https://next10km-studio.github.io/ko/">
@@ -22,7 +21,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script>try{var t=localStorage.getItem('n10-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script>try{var t=localStorage.getItem('n10-theme');document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark')}catch(e){document.documentElement.setAttribute('data-theme','dark')}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
 </head><body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -30,7 +29,7 @@
 <header class="top"><div class="wrap">
 <a class="brand" href="./" aria-label="NEXT10KM"><img src="../assets/logo/logo-mark.svg" alt="" width="32" height="32">NEXT10KM</a>
 <nav class="nav" aria-label="Main">
-<a href="#games">게임</a><a href="#about">소개</a><a href="press/">프레스 키트</a><a href="#contact">문의</a>
+<a href="#games">게임</a><a href="#about">소개</a><a href="#contact">문의</a>
 </nav>
 <div class="tools">
 <a class="btn-s" href="../en/" hreflang="en" lang="en" aria-label="언어를 영어로 전환">EN</a>
@@ -84,11 +83,6 @@
 </div>
 </div></section>
 
-<section id="press" class="band"><div class="wrap">
-<div class="sec-h"><span class="km">KM 07</span><h2>프레스 키트</h2></div>
-<div class="band-in rv"><p>기자, 스트리머, 플랫폼 담당자를 위한 로고, 팩트 시트, 스크린샷입니다. 우리 게임을 소개할 때 자유롭게 사용하세요.</p><a class="btn" href="press/">프레스 키트 열기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</div></section>
-
 <section id="contact"><div class="wrap">
 <div class="sec-h"><span class="km">KM 09</span><h2>문의</h2></div>
 <div class="rv"><p>보도, 제휴, 혹은 가벼운 인사도 좋습니다.</p><a class="mail" href="mailto:next10km.studio@gmail.com">next10km.studio@gmail.com</a></div>
@@ -97,7 +91,7 @@
 <footer class="foot"><div class="wrap">
 <span>© 2026 NEXT10KM</span>
 <span class="nocookie">쿠키 없음. 추적 없음.</span>
-<nav aria-label="Footer"><a href="press/">프레스 키트</a><a href="privacy/">개인정보 처리방침</a></nav>
+<nav aria-label="Footer"><a href="privacy/">개인정보 처리방침</a></nav>
 </div></footer>
 <script src="../assets/js/site.js" defer></script>
 </body>

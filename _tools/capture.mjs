@@ -54,8 +54,8 @@ for (const lang of ['en', 'ko']) {
     }
   }
 }
-// press + privacy (desktop light/dark en, mobile ko)
-for (const [pg, lang, scheme, w, h, mob] of [['press', 'en', 'light', 1440, 900, false], ['press', 'ko', 'dark', 390, 844, true], ['privacy', 'en', 'dark', 1440, 900, false], ['privacy', 'ko', 'light', 390, 844, true]]) {
+// privacy (desktop light/dark en, mobile ko)
+for (const [pg, lang, scheme, w, h, mob] of [['privacy', 'en', 'dark', 1440, 900, false], ['privacy', 'ko', 'light', 390, 844, true]]) {
   const ctx = await browser.newContext({ viewport: { width: w, height: h }, colorScheme: scheme, isMobile: mob });
   const page = await ctx.newPage();
   const errs = await check(page, 'x');

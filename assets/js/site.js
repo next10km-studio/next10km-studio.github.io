@@ -5,12 +5,11 @@
   var KEY = 'n10-theme';
   function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   var t = stored();
-  if (t === 'light' || t === 'dark') r.setAttribute('data-theme', t);
+  r.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
 
   function current() {
     var a = r.getAttribute('data-theme');
-    if (a) return a;
-    return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    return a === 'light' ? 'light' : 'dark'; // dark by default, system setting ignored (D-0111)
   }
   var btn = d.getElementById('theme');
   if (btn) {

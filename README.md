@@ -3,8 +3,8 @@
 Static site. No build step is needed to serve it, no external requests, no cookies, no trackers, system fonts only.
 
 - `index.html` redirects to `en/` or `ko/` by browser language.
-- `en/`, `ko/` each have `index.html`, `press/`, `privacy/`.
-- `assets/` CSS, JS, images, logos, press files. `favicon.svg`, `apple-touch-icon.png`, `404.html`.
+- `en/`, `ko/` each have `index.html`, `privacy/`.
+- `assets/` CSS, JS, images, logos. `favicon.svg`, `apple-touch-icon.png`, `404.html`.
 - `_tools/build.mjs` regenerates all HTML from one template (copy lives in the strings at the top). `_tools/capture.mjs` makes `_captures/` and the OG image. Folders starting with `_` are skipped by Jekyll on GitHub Pages.
 
 ## Edit

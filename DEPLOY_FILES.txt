@@ -1,6 +1,6 @@
 Deploy target: repo NEXT10KM/next10km.github.io (root of site/)
 Include: everything listed below (index.html, 404.html, en/, ko/, assets/, favicon.svg, apple-touch-icon.png, .nojekyll)
-Exclude: _tools/, _captures/, README.md, DEPLOY_FILES.txt, assets/press/press-kit.zip (zip is gitignored; not linked)
+Exclude: _tools/, _captures/, README.md, DEPLOY_FILES.txt
 Total: 24 files, 1059739 bytes (1.01 MiB)
 
 .nojekyll  0
@@ -15,15 +15,9 @@ assets/img/og.png  162103
 assets/js/site.js  1894
 assets/logo/logo-mark-light.svg  378
 assets/logo/logo-mark.svg  378
-assets/press/cinderwheel-keyart-1920.webp  245112
-assets/press/fuse-slide-cover-1920.webp  151872
-assets/press/fuse-slide-gameplay-1080x1920.webp  81476
-assets/press/fuse-slide-title-1080x1920.webp  132604
 en/index.html  7698
-en/press/index.html  5053
 en/privacy/index.html  3901
 favicon.svg  297
 index.html  1583
 ko/index.html  8211
-ko/press/index.html  5270
 ko/privacy/index.html  4293

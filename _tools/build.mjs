@@ -19,7 +19,7 @@ const T = {
     title: 'NEXT10KM | Small games for the browser',
     desc: 'NEXT10KM is a small indie studio making web and mobile browser games. Play Fuse Slide now; Rift Guardian and CINDERWHEEL are on the road.',
     skip: 'Skip to content',
-    nav: { games: 'Games', about: 'About', press: 'Press kit', contact: 'Contact' },
+    nav: { games: 'Games', about: 'About', contact: 'Contact' },
     themeLabel: 'Toggle light and dark theme', langLabel: 'Switch language to Korean',
     eyebrow: 'Indie game studio / web + mobile browser',
     lede: 'We make small games that open in a tab, and keep running toward the next one.',
@@ -43,33 +43,10 @@ const T = {
       ['Instant', 'No install and no sign-up wall. A link, a tap, and the game is running on your phone or desktop.'],
       ['Finished, then polished', 'We care about the feel: how a swipe lands, how a reward pops. We ship the game, then keep running.'],
     ],
-    pressH: 'Press kit', pressKm: 'KM 07',
-    pressP: 'Logos, a fact sheet and screenshots for writers, streamers and platform teams. Free to use when covering our games.',
-    pressCta: 'Open the press kit',
     contactH: 'Contact', contactKm: 'KM 09',
     contactP: 'Press, partnerships, or just a hello.',
     mailPh: 'contact email (to be announced)', mailNote: 'The contact address is not published yet.',
-    footPrivacy: 'Privacy', footNoCookie: 'No cookies. No trackers.', footPress: 'Press kit', rights: `© ${YEAR} NEXT10KM`,
-    press: {
-      title: 'Press kit | NEXT10KM', desc: 'Logos, fact sheet and screenshots for NEXT10KM and its games.',
-      h1: 'Press kit', intro: 'Everything you need to write about NEXT10KM. Please use the assets as provided and credit the studio.',
-      factsH: 'Fact sheet',
-      facts: [
-        ['Studio', 'NEXT10KM'], ['What we do', 'Small indie studio making web and mobile browser games'],
-        ['Released', 'Fuse Slide (puzzle), playable on Playgama'], ['In development', 'Rift Guardian (3D combat defense)'],
-        ['Coming soon', 'CINDERWHEEL (working title)'], ['Website', 'This site'], ['Contact', null],
-      ],
-      logoH: 'Logo', logoP: 'Mark only, SVG. The wordmark is set in the site display type; do not stretch or recolour the mark.',
-      darkL: 'Mark, dark', lightL: 'Mark, light',
-      shotH: 'Screenshots', shotP: 'Click to open the full size. All images are from our own games.',
-      shots: [
-        ['fuse-slide-cover-1920.webp', 'fuse-slide-cover.webp', 'Fuse Slide key art (1920x1080)'],
-        ['fuse-slide-gameplay-1080x1920.webp', 'fuse-slide-play.webp', 'Fuse Slide gameplay, portrait (1080x1920)'],
-        ['fuse-slide-title-1080x1920.webp', 'fuse-slide-title.webp', 'Fuse Slide title screen, portrait (1080x1920)'],
-        ['cinderwheel-keyart-1920.webp', 'cinderwheel-keyart.webp', 'CINDERWHEEL key art, working title (1920x1080)'],
-      ],
-      zipH: 'Download all', zipP: 'Logos, screenshots and fact sheet in one archive.', zip: 'Download press-kit.zip',
-    },
+    footPrivacy: 'Privacy', footNoCookie: 'No cookies. No trackers.', rights: `© ${YEAR} NEXT10KM`,
     priv: {
       title: 'Privacy | NEXT10KM', desc: 'Privacy policy for the NEXT10KM website. No cookies, no trackers.',
       h1: 'Privacy', upd: `Last updated: ${YEAR}-12-31`,
@@ -89,7 +66,7 @@ const T = {
     title: 'NEXT10KM | 브라우저에서 바로 즐기는 작은 게임',
     desc: 'NEXT10KM은 웹과 모바일 브라우저 게임을 만드는 소규모 인디 스튜디오입니다. 퓨즈 슬라이드를 지금 플레이하세요. 리프트 가디언과 CINDERWHEEL이 뒤를 잇습니다.',
     skip: '본문으로 건너뛰기',
-    nav: { games: '게임', about: '소개', press: '프레스 키트', contact: '문의' },
+    nav: { games: '게임', about: '소개', contact: '문의' },
     themeLabel: '라이트/다크 테마 전환', langLabel: '언어를 영어로 전환',
     eyebrow: '인디 게임 스튜디오 / 웹 + 모바일 브라우저',
     lede: '탭 하나로 열리는 작은 게임을 만들고, 다음 10km를 계속 달립니다.',
@@ -113,33 +90,10 @@ const T = {
       ['바로 시작', '설치도, 가입 장벽도 없습니다. 링크를 누르면 휴대폰이든 PC든 바로 게임이 시작됩니다.'],
       ['완성하고, 다듬고', '스와이프가 닿는 느낌, 보상이 터지는 순간까지 신경 씁니다. 게임을 내놓고, 다시 달립니다.'],
     ],
-    pressH: '프레스 키트', pressKm: 'KM 07',
-    pressP: '기자, 스트리머, 플랫폼 담당자를 위한 로고, 팩트 시트, 스크린샷입니다. 우리 게임을 소개할 때 자유롭게 사용하세요.',
-    pressCta: '프레스 키트 열기',
     contactH: '문의', contactKm: 'KM 09',
     contactP: '보도, 제휴, 혹은 가벼운 인사도 좋습니다.',
     mailPh: '문의 메일 (추후 공지)', mailNote: '문의 메일 주소는 아직 공개되지 않았습니다.',
-    footPrivacy: '개인정보 처리방침', footNoCookie: '쿠키 없음. 추적 없음.', footPress: '프레스 키트', rights: `© ${YEAR} NEXT10KM`,
-    press: {
-      title: '프레스 키트 | NEXT10KM', desc: 'NEXT10KM과 게임의 로고, 팩트 시트, 스크린샷.',
-      h1: '프레스 키트', intro: 'NEXT10KM을 소개하는 데 필요한 자료입니다. 제공된 그대로 사용하고 스튜디오를 표기해 주세요.',
-      factsH: '팩트 시트',
-      facts: [
-        ['스튜디오', 'NEXT10KM'], ['하는 일', '웹·모바일 브라우저 게임을 만드는 소규모 인디 스튜디오'],
-        ['출시작', 'Fuse Slide (퍼즐), Playgama에서 플레이 가능'], ['개발 중', 'Rift Guardian (3D 전투 디펜스)'],
-        ['출시 예정', 'CINDERWHEEL (가제)'], ['웹사이트', '이 사이트'], ['문의', null],
-      ],
-      logoH: '로고', logoP: '마크 단독, SVG 파일입니다. 워드마크는 사이트 표제 서체로 표기하며, 마크를 늘리거나 색을 바꾸지 마세요.',
-      darkL: '마크 (다크)', lightL: '마크 (라이트)',
-      shotH: '스크린샷', shotP: '클릭하면 원본 크기로 열립니다. 모두 자사 게임 화면입니다.',
-      shots: [
-        ['fuse-slide-cover-1920.webp', 'fuse-slide-cover.webp', 'Fuse Slide 키아트 (1920x1080)'],
-        ['fuse-slide-gameplay-1080x1920.webp', 'fuse-slide-play.webp', 'Fuse Slide 플레이 화면, 세로 (1080x1920)'],
-        ['fuse-slide-title-1080x1920.webp', 'fuse-slide-title.webp', 'Fuse Slide 타이틀 화면, 세로 (1080x1920)'],
-        ['cinderwheel-keyart-1920.webp', 'cinderwheel-keyart.webp', 'CINDERWHEEL 키아트, 가제 (1920x1080)'],
-      ],
-      zipH: '전체 다운로드', zipP: '로고, 스크린샷, 팩트 시트를 한 파일로.', zip: 'press-kit.zip 다운로드',
-    },
+    footPrivacy: '개인정보 처리방침', footNoCookie: '쿠키 없음. 추적 없음.', rights: `© ${YEAR} NEXT10KM`,
     priv: {
       title: '개인정보 처리방침 | NEXT10KM', desc: 'NEXT10KM 웹사이트 개인정보 처리방침. 쿠키 없음, 추적 없음.',
       h1: '개인정보 처리방침', upd: `최종 수정: ${YEAR}-12-31`,
@@ -158,7 +112,7 @@ const T = {
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-const themeInit = `<script>try{var t=localStorage.getItem('n10-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>`;
+const themeInit = `<script>try{var t=localStorage.getItem('n10-theme');document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark')}catch(e){document.documentElement.setAttribute('data-theme','dark')}</script>`;
 
 function mail(c, cls) {
   return CONTACT ? `<a class="mail" href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>` : `<span class="mail"><span class="ph">${esc(c.mailPh)}</span></span>`;
@@ -169,15 +123,14 @@ function head(c, { title, desc, depth, sub }) {
   const own = `${c.lang}/${sub}`;
   const og = SITE_URL ? `${SITE_URL}assets/img/og.png` : `${b}assets/img/og.png`;
   return `<!doctype html>
-<html lang="${c.htmlLang}">
+<html lang="${c.htmlLang}" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111316" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#111316">
 ${SITE_URL ? `<link rel="canonical" href="${SITE_URL}${own}">\n<link rel="alternate" hreflang="en" href="${SITE_URL}en/${sub}">\n<link rel="alternate" hreflang="ko" href="${SITE_URL}ko/${sub}">\n` : ''}<link rel="icon" href="${b}favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${b}apple-touch-icon.png">
 <meta property="og:type" content="website">
@@ -205,7 +158,7 @@ function header(c, depth, sub) {
 <header class="top"><div class="wrap">
 <a class="brand" href="${idx || './'}" aria-label="NEXT10KM"><img src="${b}assets/logo/logo-mark.svg" alt="" width="32" height="32">NEXT10KM</a>
 <nav class="nav" aria-label="Main">
-<a href="${a('games')}">${c.nav.games}</a><a href="${a('about')}">${c.nav.about}</a><a href="${idx}press/">${c.nav.press}</a><a href="${a('contact')}">${c.nav.contact}</a>
+<a href="${a('games')}">${c.nav.games}</a><a href="${a('about')}">${c.nav.about}</a><a href="${a('contact')}">${c.nav.contact}</a>
 </nav>
 <div class="tools">
 <a class="btn-s" href="${depth === 1 ? '../' + c.other + '/' + sub : '../../' + c.other + '/' + sub}" hreflang="${c.other}" lang="${c.other}" aria-label="${c.langLabel}">${c.otherLabel}</a>
@@ -219,7 +172,7 @@ function footer(c, depth) {
   return `<footer class="foot"><div class="wrap">
 <span>${c.rights}</span>
 <span class="nocookie">${c.footNoCookie}</span>
-<nav aria-label="Footer"><a href="${idx}press/">${c.footPress}</a><a href="${idx}privacy/">${c.footPrivacy}</a></nav>
+<nav aria-label="Footer"><a href="${idx}privacy/">${c.footPrivacy}</a></nav>
 </div></footer>
 <script src="${'../'.repeat(depth)}assets/js/site.js" defer></script>
 </body>
@@ -281,35 +234,12 @@ ${rail()}
 </div>
 </div></section>
 
-<section id="press" class="band"><div class="wrap">
-<div class="sec-h"><span class="km">${c.pressKm}</span><h2>${c.pressH}</h2></div>
-<div class="band-in rv"><p>${c.pressP}</p><a class="btn" href="press/">${c.pressCta} ${arrow}</a></div>
-</div></section>
-
 <section id="contact"><div class="wrap">
 <div class="sec-h"><span class="km">${c.contactKm}</span><h2>${c.contactH}</h2></div>
 <div class="rv"><p>${c.contactP}</p>${mail(c)}${CONTACT ? '' : `<p class="note">${c.mailNote}</p>`}</div>
 </div></section>
 </main>
 ` + footer(c, 1);
-}
-
-function pressPage(c) {
-  const p = c.press, b = '../../';
-  const facts = p.facts.map(([k, v]) => `<dt>${k}</dt><dd>${v === null ? (CONTACT ? `<a href="mailto:${esc(CONTACT)}">${esc(CONTACT)}</a>` : `<span class="ph">${esc(c.mailPh)}</span>`) : v}</dd>`).join('');
-  return head(c, { title: p.title, desc: p.desc, depth: 2, sub: 'press/' }) + header(c, 2, 'press/') + `
-<main id="main" class="page"><div class="wrap">
-<h1>${p.h1}</h1><p class="prose">${p.intro}</p>
-<h2>${p.factsH}</h2><dl class="facts">${facts}</dl>
-<h2>${p.logoH}</h2><p class="prose">${p.logoP}</p>
-<div class="logos">
-<figure><a href="${b}assets/logo/logo-mark.svg" download><img src="${b}assets/logo/logo-mark.svg" alt="NEXT10KM mark" width="120" height="120"></a><figcaption>${p.darkL} (SVG)</figcaption></figure>
-<figure><a href="${b}assets/logo/logo-mark-light.svg" download><img src="${b}assets/logo/logo-mark-light.svg" alt="NEXT10KM mark, light" width="120" height="120"></a><figcaption>${p.lightL} (SVG)</figcaption></figure>
-</div>
-<h2>${p.shotH}</h2><p class="prose">${p.shotP}</p>
-<div class="pgrid">${p.shots.map(([full, thumb, cap]) => `<figure><a href="${b}assets/press/${full}"><img src="${b}assets/img/${thumb}" alt="${esc(cap)}" loading="lazy"></a><figcaption>${cap}</figcaption></figure>`).join('')}</div>
-</div></main>
-` + footer(c, 2);
 }
 
 function privacyPage(c) {
@@ -327,12 +257,11 @@ function w(rel, s) { const f = join(ROOT, rel); mkdirSync(dirname(f), { recursiv
 for (const k of ['en', 'ko']) {
   const c = T[k];
   w(`${k}/index.html`, indexPage(c));
-  w(`${k}/press/index.html`, pressPage(c));
   w(`${k}/privacy/index.html`, privacyPage(c));
 }
 
 w('index.html', `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NEXT10KM</title><meta name="description" content="${esc(T.en.desc)}">
 <meta name="color-scheme" content="light dark">
 ${SITE_URL ? `<link rel="alternate" hreflang="en" href="${SITE_URL}en/"><link rel="alternate" hreflang="ko" href="${SITE_URL}ko/"><link rel="alternate" hreflang="x-default" href="${SITE_URL}en/">` : ''}
@@ -348,7 +277,10 @@ ${SITE_URL ? `<link rel="alternate" hreflang="en" href="${SITE_URL}en/"><link re
 w('404.html', `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>404 | NEXT10KM</title><meta name="robots" content="noindex">
 <meta name="color-scheme" content="light dark">
-<style>body{font:1.1rem/1.6 system-ui,"Malgun Gothic",sans-serif;margin:0;padding:12vh 1.5rem;background:#111316;color:#efece4}@media(prefers-color-scheme:light){body{background:#f4f1ea;color:#15171b}}h1{font:800 5rem/1 "Bahnschrift","Arial Narrow",sans-serif;margin:0 0 1rem;color:#e8431a}a{color:inherit;font-weight:700}</style></head>
+<style>body{font:1.1rem/1.6 system-ui,"Malgun Gothic",sans-serif;margin:0;padding:12vh 1.5rem;background:#111316;color:#efece4}h1{font:800 5rem/1 "Bahnschrift","Arial Narrow",sans-serif;margin:0 0 1rem;color:#e8431a}a{color:inherit;font-weight:700}</style></head>
 <body><h1>404</h1><p>This stretch of road is empty. / 이 길에는 아무것도 없습니다.</p><p><b>NEXT10KM</b></p></body></html>
 `);
+// press kit removed (D-0111): delete leftovers from earlier builds
+import { rmSync } from 'node:fs';
+for (const p of ['en/press', 'ko/press', 'assets/press']) rmSync(join(ROOT, p), { recursive: true, force: true });
 console.log('built');

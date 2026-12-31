@@ -1,13 +1,12 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NEXT10KM | Small games for the browser</title>
 <meta name="description" content="NEXT10KM is a small indie studio making web and mobile browser games. Play Fuse Slide now; Rift Guardian and CINDERWHEEL are on the road.">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111316" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#111316">
 <link rel="canonical" href="https://next10km-studio.github.io/en/">
 <link rel="alternate" hreflang="en" href="https://next10km-studio.github.io/en/">
 <link rel="alternate" hreflang="ko" href="https://next10km-studio.github.io/ko/">
@@ -22,7 +21,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script>try{var t=localStorage.getItem('n10-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<script>try{var t=localStorage.getItem('n10-theme');document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark')}catch(e){document.documentElement.setAttribute('data-theme','dark')}</script>
 <link rel="stylesheet" href="../assets/css/site.css">
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
@@ -30,7 +29,7 @@
 <header class="top"><div class="wrap">
 <a class="brand" href="./" aria-label="NEXT10KM"><img src="../assets/logo/logo-mark.svg" alt="" width="32" height="32">NEXT10KM</a>
 <nav class="nav" aria-label="Main">
-<a href="#games">Games</a><a href="#about">About</a><a href="press/">Press kit</a><a href="#contact">Contact</a>
+<a href="#games">Games</a><a href="#about">About</a><a href="#contact">Contact</a>
 </nav>
 <div class="tools">
 <a class="btn-s" href="../ko/" hreflang="ko" lang="ko" aria-label="Switch language to Korean">한국어</a>
@@ -84,11 +83,6 @@
 </div>
 </div></section>
 
-<section id="press" class="band"><div class="wrap">
-<div class="sec-h"><span class="km">KM 07</span><h2>Press kit</h2></div>
-<div class="band-in rv"><p>Logos, a fact sheet and screenshots for writers, streamers and platform teams. Free to use when covering our games.</p><a class="btn" href="press/">Open the press kit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-</div></section>
-
 <section id="contact"><div class="wrap">
 <div class="sec-h"><span class="km">KM 09</span><h2>Contact</h2></div>
 <div class="rv"><p>Press, partnerships, or just a hello.</p><a class="mail" href="mailto:next10km.studio@gmail.com">next10km.studio@gmail.com</a></div>
@@ -97,7 +91,7 @@
 <footer class="foot"><div class="wrap">
 <span>© 2026 NEXT10KM</span>
 <span class="nocookie">No cookies. No trackers.</span>
-<nav aria-label="Footer"><a href="press/">Press kit</a><a href="privacy/">Privacy</a></nav>
+<nav aria-label="Footer"><a href="privacy/">Privacy</a></nav>
 </div></footer>
 <script src="../assets/js/site.js" defer></script>
 </body>
