@@ -1,0 +1,13 @@
+import { createRequire } from 'node:module';
+import path from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+const require = createRequire('C:/NEXT10KM/Factory/games/N10-002/package.json');
+const { chromium } = require('@playwright/test');
+const here = path.dirname(fileURLToPath(import.meta.url));
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 1500, height: 900 }, deviceScaleFactor: 1 });
+await p.goto(pathToFileURL(path.join(here, 'board.html')).href);
+await p.waitForTimeout(500);
+await p.screenshot({ path: path.join(here, 'board.png'), fullPage: true });
+await b.close();
+console.log('board.png ok');
