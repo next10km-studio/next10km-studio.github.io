@@ -1,12 +1,15 @@
 // Generates site/en, site/ko, site/index.html from one template. Run: node site/_tools/build.mjs
 // Optional: SITE_URL=https://example.github.io/repo/ node site/_tools/build.mjs  (adds canonical + absolute og:image)
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const SITE_URL = (process.env.SITE_URL || '').replace(/\/?$/, process.env.SITE_URL ? '/' : '');
-const CONTACT = process.env.CONTACT_EMAIL || ''; // empty = placeholder shown
+let cfg = {};
+try { cfg = JSON.parse(readFileSync(join(ROOT, '_tools', 'site.config.json'), 'utf8')); } catch { /* no config: placeholders */ }
+const RAW_URL = process.env.SITE_URL || cfg.siteUrl || '';
+const SITE_URL = RAW_URL.replace(/\/?$/, RAW_URL ? '/' : '');
+const CONTACT = process.env.CONTACT_EMAIL || cfg.contactEmail || ''; // empty = placeholder shown
 const PLAY = 'https://playgama.ai/play/bx4fwsc4e3sxys';
 const YEAR = 2026;
 
@@ -305,8 +308,6 @@ function pressPage(c) {
 </div>
 <h2>${p.shotH}</h2><p class="prose">${p.shotP}</p>
 <div class="pgrid">${p.shots.map(([full, thumb, cap]) => `<figure><a href="${b}assets/press/${full}"><img src="${b}assets/img/${thumb}" alt="${esc(cap)}" loading="lazy"></a><figcaption>${cap}</figcaption></figure>`).join('')}</div>
-<h2>${p.zipH}</h2><p class="prose">${p.zipP}</p>
-<p><a class="btn" href="${b}assets/press/press-kit.zip" download>${p.zip} ${arrow}</a></p>
 </div></main>
 ` + footer(c, 2);
 }
